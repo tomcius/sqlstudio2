@@ -646,3 +646,5 @@ The Endless Console sends the whole prompt in one request. Support for multiple 
 
 Driver behavior reference: https://pymysql.readthedocs.io/en/latest/modules/cursors.html
 Tailwind integration reference: https://tailwindcss.com/docs/installation/using-vite
+
+<!-- CI probe: docs-only change -->
